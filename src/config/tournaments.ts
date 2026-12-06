@@ -38,7 +38,7 @@ export const tournaments: TournamentConfig[] = [
     name: 'Baker Scotch Doubles',
     description:
       'A fun doubles tournament where partners alternate frames, combining their scores for a unique team dynamic.',
-    csvUrl: 'https://c-ubowl.com/wp-content/uploads/2026/06/bowling.csv',
+    csvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQpNlgEre6fJCkz-cGIF5sh4tRPX9S58RwazK-kVe0shUnHpDCyrH0M88AiB83bix9skBLw3hhXR428/pub?gid=1111824680&single=true&output=csv',
     dates: 'Dec 6, 2026 at 1:00 PM', // General schedule string format
     location: 'Arrowhead Lanes, Champaign, IL',
     scratchOnly: false,
