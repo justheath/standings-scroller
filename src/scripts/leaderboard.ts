@@ -157,6 +157,7 @@ export function initLeaderboard() {
             if (
               !['team', 'rank', 'scratchTotal', 'handicapTotal'].includes(key)
             ) {
+              console.info
               const cell = rowEl.querySelector(`.game-${key}`);
               if (cell) {
                 const currentScore = teamData[key];
