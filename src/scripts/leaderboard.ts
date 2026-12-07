@@ -103,7 +103,13 @@ export function initLeaderboard() {
           headers: { Accept: 'text/csv, text/plain, */*' },
         });
 
-        if (!response.ok) return;
+        if (!response.ok) {
+          console.warn(`Failed to fetch CSV data: ${response.status} ${response.statusText}`);
+          return;
+        } else {
+          console.log(`Successfully fetched CSV data from ${remoteCsvUrl} at ${new Date().toLocaleTimeString()}`);
+        }
+
         const csvText = await response.text();
 
         if (csvText.trim().startsWith('<!DOCTYPE html>')) return;
